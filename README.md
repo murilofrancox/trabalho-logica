@@ -17,6 +17,7 @@ Sistema em linguagem C, executado no terminal, para gerenciar um campeonato de f
 4-excluir um time, removendo também todas as partidas dele e recalculando a pontuação dos demais
 
 Os dados são gravados em arquivos de texto, então o campeonato continua salvo mesmo depois de fechar o programa
+
 Como compilar e executar:
 
 Ambiente usado: OnlineGdb com o compilador GCC.
