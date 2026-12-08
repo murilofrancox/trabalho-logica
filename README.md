@@ -5,6 +5,7 @@ Integrantes:
 Murilo Franco
 César Schenkel
 
+
 Descrição do sistema
 
 Sistema em linguagem C, executado no terminal, para gerenciar um campeonato de futsal no formato de pontos corridos. Com ele é possível:
@@ -18,6 +19,7 @@ Sistema em linguagem C, executado no terminal, para gerenciar um campeonato de f
 
 Os dados são gravados em arquivos de texto, então o campeonato continua salvo mesmo depois de fechar o programa
 
+
 Como compilar e executar:
 
 Ambiente usado: OnlineGdb com o compilador GCC.
@@ -30,6 +32,7 @@ gcc main.c funcoes.c bibliotecas.c -o sistema
 
 3-Execute
 
+
 Módulos do projeto:
 1-main.c:	Menu principal e fluxo do programa 
 
@@ -41,6 +44,7 @@ Módulos do projeto:
 
 5-bibliotecas.h: Bibliotecas padrão, constantes (#define), struct "Time" e declaração "extern" das variáveis globais
 
+
 Principais structs utilizadas:
 O sistema usa uma única struct, a Time, que guarda os dados de cada equipe:
 
@@ -48,6 +52,7 @@ typedef struct {
     char nome[50];
     int pontos, jogos, vitorias, empates, derrotas, gp, gc;
 } Time;
+
 
 Principais funções:
 1-cadastrar(): Cadastra um novo time e grava no arquivo de partidas
@@ -58,6 +63,7 @@ Principais funções:
 
 4-excluir():	Remove um time e todas as partidas dele, recalculando a tabela
 
+
 Arquivos utilizados para armazenamento:
 1-partidas_futsal.txt: Arquivo principal (fonte de verdade). Guarda os times e os jogos
 
@@ -66,6 +72,7 @@ Arquivos utilizados para armazenamento:
 3-time_NomeDoTime.txt:	Um arquivo por time, com estatísticas completas (pontos, jogos, vitórias, empates, derrotas, gols pró, gols contra e saldo)	
 
 4-partidas_futsal.tmp:	Arquivo temporário usado só ao excluir um time	
+
 
 Regras de negócio implementadas:
 1-Limite de times: no máximo 20 times cadastrados.
@@ -93,6 +100,7 @@ mais gols pró.
 
 8-Validação de entrada: letras ou valores fora da faixa não travam o programa; o usuário é avisado e pode tentar de novo.
 
+
 Principais decisões tomadas durante o desenvolvimento:
 1-Arquivo de partidas como única fonte de verdade: em vez de salvar as estatísticas diretamente, o sistema guarda só os times e os jogos, e recalcula tudo ao iniciar (carregar()). Isso evita inconsistências entre os dados.
 
@@ -111,6 +119,7 @@ Principais decisões tomadas durante o desenvolvimento:
 8-Ordenação em cópia: a tabela é ordenada num vetor auxiliar (bubble sort), mantendo a ordem original de cadastro.
 
 9-Código dividido em módulos: separação em main, funcoes e bibliotecas para organizar o projeto (menu, lógica e dados globais).
+
 
 Registro do uso de ferramentas de IA:
 1-Ferramenta utilizada: Claude (Anthropic).
